@@ -1,4 +1,4 @@
-# Hi, I'm Subasri S 👋
+# Hi, I'm Subasri S 
 
 🎓 Final Year B.Tech Information Technology Student
 
